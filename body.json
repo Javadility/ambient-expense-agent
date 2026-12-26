@@ -1,0 +1,9 @@
+{
+    "message":  {
+                    "attributes":  {
+                                       "source":  "test"
+                                   },
+                    "data":  "eyJhbW91bnQiOjQ1LCJzdWJtaXR0ZXIiOiJib2JAY29tcGFueS5jb20iLCJjYXRlZ29yeSI6Im1lYWxzIiwiZGVzY3JpcHRpb24iOiJUZWFtIGx1bmNoIiwiZGF0ZSI6IjIwMjYtMDQtMTIifQ=="
+                },
+    "subscription":  "test-sub"
+}
